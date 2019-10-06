@@ -1,0 +1,1 @@
+The objective of this study is to investigate the relative effects and interactions of climate and herbivory on the radial growth of deciduous shrub genera at the boreal-tundra ecotone in eastern interior Alaska using dendroecological methods.
